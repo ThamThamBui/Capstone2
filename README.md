@@ -63,11 +63,11 @@ Your initial starter files were **moved into the planned package structure** (no
 - `src/test/java/tests/ElearningLoginTest.java` → `src/test/java/student/ElearningLoginTest.java`
 - `src/test/java/utils/ConfigReader.java` → `src/main/java/config/ConfigReader.java`
 
-### Which track would you like to take (Person A or Person B)?
-- **Person A**:
+### Role Assignment (Confirmed)
+- **Person A (Teammate)**:
   - **Features**: Register, login, logout, course list, search, course detail, enroll, profile
   - **Framework & Bonus**: Driver factory, `BasePage`, `BaseTest`, config, wait helpers; GitHub Actions CI & setup/run README
-- **Person B**:
+- **Person B (Muddy)**:
   - **Features**: Admin login & access rights, user CRUD, course CRUD, enrollment approval *(or split student side if GV/admin access is unavailable)*
   - **Framework & Bonus**: Logger, Allure report, screenshot on fail, JSON/CSV data readers, test data generator; parallel execution & reports/logs/data README
 
