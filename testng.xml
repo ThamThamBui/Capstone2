@@ -1,5 +1,5 @@
 <!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
-<suite name="Capstone2 Demo2 Suite" verbose="1">
+<suite name="Capstone2 Demo2 Suite" parallel="classes" thread-count="2" verbose="1">
     <listeners>
         <listener class-name="base.TestListener"/>
     </listeners>

@@ -1,0 +1,4 @@
+caseName,taiKhoan,hoTen,email,soDt,maLoaiNguoiDung,expectedValid
+valid_student_sample,auto_stu_001,Auto Student,auto_stu_001@example.test,0912345678,HV,true
+empty_username,,Auto Empty,empty_user@example.test,0912345678,HV,false
+invalid_email,auto_stu_002,Auto BadEmail,not-an-email,0912345678,HV,false

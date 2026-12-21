@@ -29,4 +29,13 @@ public final class JsonDataReader {
             throw new RuntimeException("Failed to read JSON test data: " + resourcePath, e);
         }
     }
+
+    public static <T> Object[][] readAsDataProvider(String resourcePath, Class<T> elementType) {
+        List<T> items = readList(resourcePath, elementType);
+        Object[][] data = new Object[items.size()][1];
+        for (int i = 0; i < items.size(); i++) {
+            data[i][0] = items.get(i);
+        }
+        return data;
+    }
 }
