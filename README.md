@@ -54,3 +54,20 @@ src/
 - Locators live only in page classes; assertions live only in test classes.
 - Use `TestDataGenerator` for unique timestamped data on the shared `demo2` server.
 - Work on feature branches and merge via Pull Request.
+
+## Note for Teammate (File Reorganization & Role Pick)
+Your initial starter files were **moved into the planned package structure** (nothing was lost):
+- `src/main/java/pages/BasePage.java` → `src/main/java/core/BasePage.java`
+- `src/main/java/pages/ElearningLoginPage.java` → `src/main/java/pages/student/ElearningLoginPage.java`
+- `src/test/java/tests/BaseTest.java` → `src/test/java/base/BaseTest.java`
+- `src/test/java/tests/ElearningLoginTest.java` → `src/test/java/student/ElearningLoginTest.java`
+- `src/test/java/utils/ConfigReader.java` → `src/main/java/config/ConfigReader.java`
+
+### Which track would you like to take (Person A or Person B)?
+- **Person A**:
+  - **Features**: Register, login, logout, course list, search, course detail, enroll, profile
+  - **Framework & Bonus**: Driver factory, `BasePage`, `BaseTest`, config, wait helpers; GitHub Actions CI & setup/run README
+- **Person B**:
+  - **Features**: Admin login & access rights, user CRUD, course CRUD, enrollment approval *(or split student side if GV/admin access is unavailable)*
+  - **Framework & Bonus**: Logger, Allure report, screenshot on fail, JSON/CSV data readers, test data generator; parallel execution & reports/logs/data README
+
