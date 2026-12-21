@@ -39,3 +39,10 @@ build/
 
 ### Mac OS ###
 .DS_Store
+
+### Test Outputs & Local Secrets ###
+logs/
+screenshots/
+test-output/
+.env
+*.local.properties

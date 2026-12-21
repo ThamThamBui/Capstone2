@@ -1,0 +1,8 @@
+[
+  {
+    "caseName": "valid_student_placeholder",
+    "taiKhoanEnv": "TEST_STUDENT_USER",
+    "matKhauEnv": "TEST_STUDENT_PASS",
+    "expectedSuccess": true
+  }
+]

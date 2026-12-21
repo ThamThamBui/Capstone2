@@ -1,0 +1,18 @@
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Capstone2 Demo2 Suite" verbose="1">
+    <listeners>
+        <listener class-name="base.TestListener"/>
+    </listeners>
+
+    <test name="Student Tests">
+        <packages>
+            <package name="student.*"/>
+        </packages>
+    </test>
+
+    <test name="Admin Tests">
+        <packages>
+            <package name="admin.*"/>
+        </packages>
+    </test>
+</suite>
